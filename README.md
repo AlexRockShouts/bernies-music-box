@@ -59,4 +59,5 @@ make run-ui        # Run Svelte UI in dev mode
 
 ## License
 
-MIT
+This project is licensed under MITNC-1.0 (`LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for the full terms.
+
